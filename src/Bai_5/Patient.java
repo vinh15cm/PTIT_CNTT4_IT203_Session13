@@ -1,0 +1,42 @@
+package Bai_5;
+
+public class Patient {
+    private String id;
+    private String fullName;
+    private int age;
+    private String diagnosis;
+
+    public Patient(String id, String fullName, int age, String diagnosis) {
+        this.id = id;
+        this.fullName = fullName;
+        this.age = age;
+        this.diagnosis = diagnosis;
+    }
+
+    //getter
+
+    public String getId() {
+        return id;
+    }
+
+    public String getFullName() {
+        return fullName;
+    }
+
+    public int getAge() {
+        return age;
+    }
+
+    public String getDiagnosis() {
+        return diagnosis;
+    }
+    // setter
+
+    public void setDiagnosis(String diagnosis) {
+        this.diagnosis = diagnosis;
+    }
+    @Override
+    public String toString(){
+        return String.format("ID: %s | Ten: %s | Tuoi: %d | Chan doan: %s" , id,fullName,age,diagnosis);
+    }
+}
